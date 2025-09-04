@@ -1,0 +1,5 @@
+{
+  "name": "AOMM Framework Use Case Analyzer",
+  "description": "An intelligent tool that analyzes network operations use cases, maps them to the TM Forum Autonomous Operations Maturity Model (AOMM) framework, and provides a detailed maturity score with justifications.",
+  "requestFramePermissions": []
+}
